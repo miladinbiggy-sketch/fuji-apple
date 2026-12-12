@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+*.blend1
+.venv/
+.DS_Store
+
+preview/fuji.png
